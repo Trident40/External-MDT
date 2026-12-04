@@ -20,5 +20,5 @@ Nothing is lost between sessions, reboots, or portable `.exe` updates. You can o
 ## Global Hotkeys (Work Even While FiveM Has Focus)
 - **ALT + M**: Toggle between the compact click-through middle-right tab (`MDT · ALT+M`) and the opened MDT.
 - **ALT + L**: Toggle Click-Through Passthrough Mode so FiveM keeps 100% of keyboard, radio PTT, and mouse input.
-- **ALT + P**: Toggle Streamer / OpSec Privacy Mode (masks Detective Boards, Warrants, Room Codes, and Webhook URLs).
+- **ALT + P**: Toggle Streamer / OpSec Privacy Mode (masks Detective Boards, Warrants, and Webhook URLs).
 - **Alt + 1..9 / Alt + 0**: Jump directly to any MDT tab when focused.
