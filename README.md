@@ -156,7 +156,7 @@ Train the next generation of officers with structured, fair, and effortless eval
 See where violent crime is surging across Los Santos and Blaine County in real time. Click anywhere on the interactive **GTA V San Andreas CAD Map** to drop color-coded incident markers, automatically detect **Priority Patrol Corridors** when clusters form, and sync pins live across your entire department.
 
 <p align="center">
-  <img src="docs/screenshots/09-hotzones.png" alt="Hotzones Interactive GTA V San Andreas Crime Heat Map" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/09-hotzones.png" alt="Hotzones Interactive GTA V San Andreas Crime Heat Map" width="840" />
 </p>
 
 - **Interactive Zoomable & Pannable GTA V Map** with dynamic glowing heat-intensity clusters
