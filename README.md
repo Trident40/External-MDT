@@ -14,7 +14,7 @@ Zero game injection. Zero personal info exposed. 100% feature parity between Web
 
 <br />
 
-<img src="[docs/screenshots/09-hotzones.pn](https://github.com/Trident40/External-MDT/blob/main/Tridents-MDT/docs/screenshots/09-hotzones.png)g" alt="Trident's External MDT — Hotzones Tactical San Andreas Heat Map" width="860" />
+<img src="https://github.com/Trident40/External-MDT/blob/main/Tridents-MDT/docs/screenshots/09-hotzones.png" alt="Trident's External MDT — Hotzones Tactical San Andreas Heat Map" width="860" />
 
 </div>
 
