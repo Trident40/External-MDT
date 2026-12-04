@@ -9,7 +9,7 @@
 [![Streamer Safe](https://img.shields.io/badge/OpSec-Streamer%20Privacy%20(ALT%2BP)-a855f7?style=for-the-badge&logo=twitch&logoColor=white)](#11-streamer--opsec-privacy-mode-altp)
 [![100% Persistent](https://img.shields.io/badge/Storage-100%25%20Persistent%20Across%20Shifts-f59e0b?style=for-the-badge)](#-full-persistence--zero-pii-privacy)
 
-**A sleek, unobtrusive, always-on-top external Mobile Data Terminal built for FiveM Patrol Officers, Detectives, FTOs, and Command Staff.**  
+**A sleek, unobtrusive, always-on-top external Mobile Data Terminal built for FiveM Patrol Officers, Detectives, FTOs, and Command Staff. Modified Heavily for TideRP Officers from the original verison.**  
 Zero game injection. Zero personal info exposed. 100% feature parity between Web & Standalone Windows Desktop App.
 
 <br />
