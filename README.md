@@ -43,7 +43,7 @@ Every tab is organized into three clean tactical rail sections — **Patrol**, *
 Never freeze on radio mid-pursuit. Search over 50 essential law enforcement 10-codes by number or keyword, filter by **Status**, **Urgency**, **Traffic**, or **Medical**, and copy clean code strings in one click.
 
 <p align="center">
-  <img src="docs/screenshots/01-ten-codes.png" alt="10-Codes Quick Search and Categorized Police Codes" width="840" />
+  <img src="https://github.com/Trident40/External-MDT/blob/main/Tridents-MDT/docs/screenshots/01-ten-codes.png" alt="10-Codes Quick Search and Categorized Police Codes" width="840" />
 </p>
 
 - Instant search by code (`10-80`, `10-32`) or plain English (`pursuit`, `shots fired`, `backup`)
@@ -57,7 +57,7 @@ Never freeze on radio mid-pursuit. Search over 50 essential law enforcement 10-c
 Sound like a seasoned patrol unit on every traffic stop, felony stop, and pursuit. Type any **License Plate**, **Suspect Name**, or **Callsign** into the Live Callout Builder to hear/read it spelled out instantly using the **Official NATO Phonetic Alphabet (Alpha–Zulu)**.
 
 <p align="center">
-  <img src="docs/screenshots/02-radio-comms.png" alt="Radio Comms with Live NATO Phonetic Callout Builder and Scripts" width="840" />
+  <img src="https://github.com/Trident40/External-MDT/blob/main/Tridents-MDT/docs/screenshots/02-radio-comms.png" alt="Radio Comms with Live NATO Phonetic Callout Builder and Scripts" width="840" />
 </p>
 
 - **Live Plate & Name Speller** — Enter `42KRP8` and immediately read `4 · 2 · Kilo · Romeo · Papa · 8`
@@ -71,7 +71,7 @@ Sound like a seasoned patrol unit on every traffic stop, felony stop, and pursui
 Calculate complex multi-charge arrests in seconds without touching a calculator. Browse 70 structured Felonies (`F-001+`), Misdemeanors (`M-001+`), and Infractions (`I-001+`), stack multipliers (`x1`, `x2`, `x3`), and copy a complete booking summary straight into your CAD or Warrant Request.
 
 <p align="center">
-  <img src="docs/screenshots/03-penal-codes.png" alt="Penal Codes Browser with Live Arrest Charge Tally Bar" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/03-penal-codes.png" alt="Penal Codes Browser with Live Arrest Charge Tally Bar" width="840" />
 </p>
 
 - Filter by **Felonies**, **Misdemeanors**, **Infractions**, or legal category + sort by Code, Fine, or Jail Time
@@ -86,7 +86,7 @@ Calculate complex multi-charge arrests in seconds without touching a calculator.
 Keep high-stress scenes disciplined and courthouse-proof. Step through interactive, checkable **Standard Operating Procedures** for Traffic Stops, High-Risk Felony Stops, Pursuits, Search & Seizure, Use of Force, and Arrest Processing.
 
 <p align="center">
-  <img src="docs/screenshots/04-sops.png" alt="Interactive Standard Operating Procedure Checklists" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/04-sops.png" alt="Interactive Standard Operating Procedure Checklists" width="840" />
 </p>
 
 - Live progress tracking (`3/7 complete`) per scene procedure
@@ -100,7 +100,7 @@ Keep high-stress scenes disciplined and courthouse-proof. Step through interacti
 Designed for crisp, zero-stumble reading over voice comms. Read each numbered clause clearly, click **`Mark Miranda as Read`**, and automatically log an exact timestamp (`Logged at HH:MM:SS`) with a live green **`Read`** badge in your sidebar so you can prove compliance in your report.
 
 <p align="center">
-  <img src="docs/screenshots/05-miranda.png" alt="High-Visibility Miranda Warning HUD with Confirmed Timestamp" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/05-miranda.png" alt="High-Visibility Miranda Warning HUD with Confirmed Timestamp" width="840" />
 </p>
 
 - Large, clean, high-contrast numbered script built for peripheral reading while cuffing a suspect
@@ -114,7 +114,7 @@ Designed for crisp, zero-stumble reading over voice comms. Read each numbered cl
 Turn messy notes from a chaotic scene into a spotless, command-ready Incident Report in under 30 seconds. Type on the left while watching your formatted department report assemble live on the right — ready for one-click paste into Discord or in-game CAD.
 
 <p align="center">
-  <img src="docs/screenshots/06-incident-report.png" alt="Incident Report Builder with Live Formatted Preview" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/06-incident-report.png" alt="Incident Report Builder with Live Formatted Preview" width="840" />
 </p>
 
 - Auto-fills your **Officer Name**, **Callsign**, **Department**, and current date/time
@@ -128,7 +128,7 @@ Turn messy notes from a chaotic scene into a spotless, command-ready Incident Re
 Built for Patrol Officers and Detectives who need a judge-ready Search or Arrest Warrant **fast**. Instead of retyping case numbers, suspect IDs, stash locations, and charges, pull everything automatically with one click from your **Detective Case Board**, **Penal Code Tally**, or **Hotzone Pins**.
 
 <p align="center">
-  <img src="docs/screenshots/07-warrant-request.png" alt="Auto-Entry Superior Court Warrant Request Template" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/07-warrant-request.png" alt="Auto-Entry Superior Court Warrant Request Template" width="840" />
 </p>
 
 - **1-Click Auto-Entry Bar** — Pull **`Officer & Now`**, **`Penal Tally`**, **`Detective Case`**, or any **`Hotzone Pin`** directly into the affidavit
@@ -142,7 +142,7 @@ Built for Patrol Officers and Detectives who need a judge-ready Search or Arrest
 Train the next generation of officers with structured, fair, and effortless evaluations. Score Cadets across core patrol competencies, track practical shift milestones, log strengths and remedial action items, and generate an instant **Daily Observation Report (DOR)** for Field Training Command.
 
 <p align="center">
-  <img src="docs/screenshots/08-fto-eval.png" alt="FTO and Cadet Daily Observation Report Evaluation Tool" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/08-fto-eval.png" alt="FTO and Cadet Daily Observation Report Evaluation Tool" width="840" />
 </p>
 
 - **1–5 Competency Rating Scales** — Radio Discipline, Traffic Stops & Positioning, Officer Safety, Driving & Pursuit, Penal Code / Case Law, and Report Writing
@@ -171,7 +171,7 @@ See where violent crime is surging across Los Santos and Blaine County in real t
 The crown jewel for Major Crimes, Gang Unit, and CID roleplay. Pin **Suspects**, **Vehicles**, **Stash Locations**, **Evidence Exhibits**, and **Gangs** onto an infinite dark corkboard canvas, connect them with color-coded labeled strings (*Primary Driver*, *DNA / Prints Match*, *Parked Overnight*, *Gang Affiliation*), and export crisp board snapshots straight to Discord.
 
 <p align="center">
-  <img src="docs/screenshots/10-detective-board.png" alt="Detective Case Board Red String Evidence Web" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/10-detective-board.png" alt="Detective Case Board Red String Evidence Web" width="840" />
 </p>
 
 - **Multi-Case Management** — Run multiple active investigations (`Surveillance`, `Active Investigation`, `Warrant Pending`, `Closed`) with full persistence
@@ -187,7 +187,7 @@ The crown jewel for Major Crimes, Gang Unit, and CID roleplay. Pin **Suspects**,
 Built from the ground up for Twitch, Kick, and YouTube FiveM roleplay creators. Press **`ALT+P`** (or click **`Privacy`** in the header) to immediately blur and shield active Detective Case suspects, stash locations, red-string webs, and Discord webhook URLs — preventing stream-sniping and metagaming without closing your MDT.
 
 <p align="center">
-  <img src="docs/screenshots/11-streamer-privacy.png" alt="Streamer OpSec Privacy Mode Shielding Detective Evidence Board" width="840" />
+  <img src="Tridents-MDT/docs/screenshots/11-streamer-privacy.png" alt="Streamer OpSec Privacy Mode Shielding Detective Evidence Board" width="840" />
 </p>
 
 - **Instant Blur & Redaction Shield** over sensitive Detective Board intel and Discord Webhooks
